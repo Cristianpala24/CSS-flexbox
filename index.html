@@ -1,25 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photo Gallery</title>
+    <title>Galería Flexbox</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <header class="header">
-      <h1>css flexbox photo gallery</h1>
+      <h1>Galería con CSS Flexbox</h1>
     </header>
+    <div class="controles"><label>justify-content <select data-prop="justifyContent"><option>center</option><option>flex-start</option><option>flex-end</option><option>space-between</option><option>space-evenly</option></select></label><label>flex-direction <select data-prop="flexDirection"><option>row</option><option>row-reverse</option><option>column</option></select></label><label>gap <input type="range" min="0" max="48" value="16" data-prop="gap"></label></div>
     <div class="gallery">
-      <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/1.jpg">
-      <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/2.jpg">
-      <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/3.jpg">
-      <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/4.jpg">
-      <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/5.jpg">
-      <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/6.jpg">
-      <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/7.jpg">
-      <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/8.jpg">
-      <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/9.jpg">
+      <button type="button"><img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/1.jpg" alt="Gato, fotografía 1" loading="lazy"></button>
+      <button type="button"><img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/2.jpg" alt="Gato, fotografía 2" loading="lazy"></button>
+      <button type="button"><img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/3.jpg" alt="Gato, fotografía 3" loading="lazy"></button>
+      <button type="button"><img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/4.jpg" alt="Gato, fotografía 4" loading="lazy"></button>
+      <button type="button"><img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/5.jpg" alt="Gato, fotografía 5" loading="lazy"></button>
+      <button type="button"><img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/6.jpg" alt="Gato, fotografía 6" loading="lazy"></button>
+      <button type="button"><img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/7.jpg" alt="Gato, fotografía 7" loading="lazy"></button>
+      <button type="button"><img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/8.jpg" alt="Gato, fotografía 8" loading="lazy"></button>
+      <button type="button"><img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/9.jpg" alt="Gato, fotografía 9" loading="lazy"></button>
     </div>
+  <dialog id="visor" aria-label="Imagen ampliada"><img alt=""><form method="dialog"><button>Cerrar</button></form></dialog>
+    <script src="galeria.js"></script>
   </body>
 </html>
